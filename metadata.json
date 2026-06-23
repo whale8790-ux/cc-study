@@ -1,0 +1,6 @@
+{
+  "name": "Claude Code 交互式学习教程",
+  "description": "Anthropic 官方终端 AI 编程助手 Claude Code 的高保真实战通关教程与终端模拟器",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
